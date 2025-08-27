@@ -1,0 +1,38 @@
+.D3{
+    display: flex;
+    padding: 0 7% 70px 7%;
+    justify-content: space-between;
+    margin: auto;
+  }
+
+  .text-box2{
+    background-color: #a1a1a1;
+    border-radius: 30px;
+    float: right;
+    width: 25em;
+    height: 25em;
+    padding: 50px;
+  }
+  
+  .text-box2 h2{
+    font-size: 32px;
+    color: rgba(16,29,48,1);
+  }
+  
+  .text-box2 p{
+    font-size: 16px;
+    font-family: SF;
+  }
+
+  .dark .text-box2{
+    background-color: #3a3939;
+    
+  }
+
+  .dark .text-box2 h2{
+    color: white;
+  }
+  
+  .dark .text-box2 p{
+    color: #ffffff;
+  }

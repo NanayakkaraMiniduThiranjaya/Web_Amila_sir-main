@@ -1,0 +1,42 @@
+.D6{
+    margin: auto;
+    padding: 0 7%;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .text h2{
+    font-size: 32px;
+    color: rgba(16,29,48,1);
+  }
+
+  .text{
+    width: 25em;
+  }
+  
+  .text p{
+    font-size: 16px;
+    font-family: SF;
+  }
+  
+
+  .D6 button{
+    font-size: 16px;
+    padding: 10px 40px;
+    background-color: rgba(16,29,48,1);
+    color: #ffffff;
+    border-color: black;
+    border-width: 1px;
+    border-radius: 16px;
+    font-size: 16px;
+    font-family: SF;
+    border-style: ridge;
+  }
+
+  .D6 img{
+    height: 25em;
+  }
+
+  .dark .text h2{
+    color: #ffffff;
+  }

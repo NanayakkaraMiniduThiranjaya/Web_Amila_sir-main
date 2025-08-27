@@ -1,0 +1,63 @@
+.main{
+    margin: auto;
+    padding: 120px 7% 20px 7%;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .AJ p{
+    width: 400px;
+    font-size: 16px;
+    font-family: SF;
+  } 
+
+  .main button{
+    font-weight: 400;
+    border-radius: 16px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background: none;
+    border-style: ridge;
+  }
+
+  .main button a{
+    text-decoration: none;
+    color: #000;
+  }
+
+  .dark .main button a{
+    color: #fff1f1;
+  }
+
+  .dark .main button{    
+    border-color: #fff;
+  }
+
+  .SMbutton{
+    padding: 10px 40px;
+    background-color: rgb(16, 29, 48);
+    color: #ffffff;
+    border-radius: 16px;
+    font-size: 20pxpx;
+    border-style: ridge;
+    border-color: black;
+    border-width: 1px;
+    font-family: SF;
+    left: 0px;
+  }
+
+  #myImage{
+    margin: 30px 0 10px 0;
+    
+  }
+  
+  .dark p{
+    color: #fff;
+  }
+
+  .dark button{
+    color: #fff;
+  }
+   
+
+

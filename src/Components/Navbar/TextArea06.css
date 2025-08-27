@@ -1,0 +1,37 @@
+.D5{
+    margin: auto;
+    padding: 100px 7%;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .D5 h2{
+    font-size: 32px;
+    color: rgba(16,29,48,1);
+  }
+  
+  .D5 p{
+    font-size: 16px;
+    width: 39em;
+  }
+  
+  .D5 #button1{
+    font-size: 16px;
+    padding: 10px 40px;
+    background-color: rgba(16,29,48,1);
+    color: #ffffff;
+    border-color: black;
+    border-width: 1px;
+    border-radius: 16px;
+    font-size: 16px;
+    font-family: SF;
+    border-style: ridge;
+  }
+
+  .dark .D5 p{
+    color: white;
+  }
+
+  .dark .D5 h2{
+    color: white;
+  }

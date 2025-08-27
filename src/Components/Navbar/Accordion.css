@@ -1,0 +1,43 @@
+.accordion{
+    margin: auto;
+    padding: 0 7% 30px 7%;
+}
+
+.item{
+    background-color: rgba(16,29,48,1);
+    margin-bottom: 5px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.title{
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+    padding-bottom: 10px;
+}
+
+span{
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.content{
+    color: #ffffff;
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.5s cubic-bezier(0,1,0,1);
+}
+
+.content.show{
+    height: auto;
+    max-height: 9999px;
+    transition: all 0.5s cubic-bezier(0,1,0,1);
+    font-size: 20px;
+    max-width: 1420px;
+}
+
+.dark .content{
+ color: #ffffff;
+}

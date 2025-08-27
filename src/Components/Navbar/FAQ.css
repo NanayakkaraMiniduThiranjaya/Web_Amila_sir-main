@@ -1,0 +1,13 @@
+h1{
+    margin: auto;
+    padding: 100px 7% 50px 7%;
+}
+.ACC{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dark h1{
+    color: #ffffff;
+}

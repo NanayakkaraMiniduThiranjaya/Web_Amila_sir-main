@@ -1,0 +1,50 @@
+.D4{
+    margin: auto;
+    padding: 50px 7%;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .D4 h2{
+    font-size: 32px;
+  }
+  
+  .D4 p{
+    font-size: 16px;
+    width: 39em;
+    padding-top: 10px;
+      
+  }
+
+  .dark .D4 h2{
+    color: white;
+  }
+  
+  .dark .D4 p{
+    color: white;
+      
+  }
+
+  .backgroundD{
+    background-color: #8f8f8f;
+  }
+
+  .dark .backgroundD{
+    background-color: #3a3939;
+  }
+
+  .VI{
+    padding: 0 7% 50px 7%;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+  }
+
+  .VI img{
+    height: 26em;
+  }
+
+  .VI video{
+    height: 26em;
+    border-radius: 20px;
+  }

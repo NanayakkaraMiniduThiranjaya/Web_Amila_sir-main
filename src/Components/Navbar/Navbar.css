@@ -1,0 +1,106 @@
+.navbar{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 7px 7%;
+    background: #fff;
+    transition: 0.5s;
+    position: fixed;
+    z-index: 99;
+}
+
+
+ul a:hover {
+    background: rgba(16,29,48,1);
+    color: #ffffff;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.logo{
+    width: 60px;
+    cursor: pointer;
+}
+
+ul{
+    flex: 1;
+    list-style: none;
+    text-align: center;
+}
+
+ul li{
+    display: inline-block;
+    margin: 10px 40px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    line-height: 50px;
+}
+
+ul li a{
+    text-decoration: none;
+    color: #000000;
+}
+
+.toggle-icon{
+    width: 50px;
+    cursor: pointer;
+}
+
+.nav-button{
+    font-weight: 700;
+    margin-right: 30px;
+    border-radius: 16px;
+    border-style: ridge;
+    padding: 10px 20px;
+    font-size: 16px;
+    background: none;
+    color: #000000;
+}
+
+.nav-button a:hover {
+    background: none;
+    color: #000000;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+
+.nav-button a{
+    text-decoration: none;
+    color: #000000;
+}
+
+.dark .navbar{
+    background: #000;
+}
+
+.dark a{
+    color: #ffffff;
+}
+
+.dark .nav-button{
+    border-color: #fff;
+    color: #fff; 
+}
+
+.dark .nav-button a{
+    border-color: #fff;
+    color: #fff; 
+}
+
+
+
+
+  
+
+  
+
+  
+
+
+  
+
+
+
